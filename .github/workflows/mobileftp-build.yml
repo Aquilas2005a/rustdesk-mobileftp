@@ -7,7 +7,7 @@ on:
       - mobileftp-assistance-spike
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
