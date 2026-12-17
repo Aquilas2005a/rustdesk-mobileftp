@@ -2641,7 +2641,11 @@ class _AboutState extends State<_About> {
       final scrollController = ScrollController();
       return SingleChildScrollView(
         controller: scrollController,
-        child: _Card(title: translate('About RustDesk'), children: [
+        child: _Card(
+            title: mobileFtpAssistanceBuild
+                ? 'À propos de MobileFTP Assistance'
+                : translate('About RustDesk'),
+            children: [
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -2654,6 +2658,9 @@ class _AboutState extends State<_About> {
               SelectionArea(
                   child: Text('${translate('Build Date')}: $buildDate')
                       .marginSymmetric(vertical: 4.0)),
+              if (mobileFtpAssistanceBuild)
+                const SelectionArea(
+                    child: Text('Développé par ADIHA Aquilas Angelo')),
               if (!isWeb)
                 SelectionArea(
                     child: Text('${translate('Fingerprint')}: $fingerprint')
@@ -2663,7 +2670,9 @@ class _AboutState extends State<_About> {
                       .marginSymmetric(vertical: 4.0)),
               InkWell(
                   onTap: () {
-                    launchUrlString('https://rustdesk.com/privacy.html');
+                    launchUrlString(mobileFtpAssistanceBuild
+                        ? 'https://github.com/Aquilas2005a/mobileftp-adiha'
+                        : 'https://rustdesk.com/privacy.html');
                   },
                   child: Text(
                     translate('Privacy Statement'),
@@ -2671,7 +2680,9 @@ class _AboutState extends State<_About> {
                   ).marginSymmetric(vertical: 4.0)),
               InkWell(
                   onTap: () {
-                    launchUrlString('https://rustdesk.com');
+                    launchUrlString(mobileFtpAssistanceBuild
+                        ? 'https://github.com/Aquilas2005a/mobileftp-adiha'
+                        : 'https://rustdesk.com');
                   },
                   child: Text(
                     translate('Website'),

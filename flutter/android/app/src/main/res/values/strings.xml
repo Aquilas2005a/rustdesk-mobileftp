@@ -1,5 +1,6 @@
 <resources>
-    <string name="app_name">RustDesk</string>
-    <string name="accessibility_service_description">Allow other devices to control your phone using virtual touch, when RustDesk screen sharing is established</string>
-    <string name="foreground_service_special_use_subtype">Keeps the RustDesk remote desktop host available for authorized unattended connections and foreground notifications without starting screen capture before user approval.</string>
+    <string name="app_name">MobileFTP Assistance</string>
+    <string name="input_service_name">Contrôle MobileFTP</string>
+    <string name="accessibility_service_description">Permet à un appareil autorisé de contrôler ce téléphone pendant une session d’assistance MobileFTP.</string>
+    <string name="foreground_service_special_use_subtype">Maintient le service d’assistance à distance actif après autorisation explicite de l’utilisateur.</string>
 </resources>

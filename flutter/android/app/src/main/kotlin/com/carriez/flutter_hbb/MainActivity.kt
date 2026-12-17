@@ -1,4 +1,4 @@
-package com.carriez.flutter_hbb
+package com.adiha.mobileftp.assistance
 
 /**
  * Handle events from flutter

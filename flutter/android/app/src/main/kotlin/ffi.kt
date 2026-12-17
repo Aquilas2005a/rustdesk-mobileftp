@@ -5,7 +5,7 @@ package ffi
 import android.content.Context
 import java.nio.ByteBuffer
 
-import com.carriez.flutter_hbb.RdClipboardManager
+import com.adiha.mobileftp.assistance.RdClipboardManager
 
 object FFI {
     init {

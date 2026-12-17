@@ -1,0 +1,17 @@
+name: Build MobileFTP Assistance clients
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - mobileftp-assistance-spike
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/flutter-build.yml
+    with:
+      upload-artifact: false
+      mobileftp-build-only: true

@@ -1242,6 +1242,13 @@ pub fn is_rustdesk() -> bool {
 }
 
 #[inline]
+#[cfg(feature = "mobileftp-assistance")]
+pub fn get_uri_prefix() -> String {
+    "mobileftp://".to_owned()
+}
+
+#[inline]
+#[cfg(not(feature = "mobileftp-assistance"))]
 pub fn get_uri_prefix() -> String {
     format!("{}://", get_app_name().to_lowercase())
 }
